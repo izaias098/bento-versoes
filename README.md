@@ -2,11 +2,11 @@
 
 Um robozinho que ajuda por voz enquanto você joga, em português, grátis e rodando no seu PC. Ainda está em teste.
 
-"Oi, Bento, aumenta o volume" · "toca Matuê no Spotify" · "como eu fabrico corda?" · "guarda meu save"
+"Oi, Bento, vai chover hoje?" · "abre a calculadora" · "me lembra de beber água às 15h" · "como eu faço uma fornalha no Minecraft?"
 
 ## Baixar
 
-1. **[Baixe o Instalar-Bento.zip](https://github.com/izaias098/bento-versoes/raw/main/Instalar-Bento.zip)** (90 MB, versão 5.13.1).
+1. **[Baixe o Instalar-Bento.zip](https://github.com/izaias098/bento-versoes/raw/main/Instalar-Bento.zip)** (90 MB, versão 5.13.2).
 2. Extraia o ZIP em um disco com espaço, de preferência que não seja o do Windows.
 3. Abra o **Bento.exe** e clique em **Instalar**. Ele baixa uns 7 GB, uma vez só.
 
@@ -26,7 +26,7 @@ O Windows pode mostrar um aviso azul, porque o programa não tem assinatura paga
 ## Conferir o arquivo
 
 SHA-256 do Instalar-Bento.zip:
-`df3c2aabe333b40cc91817ce25722c0edbf9c7f03ab9e32fe44d12af5903b4e8`
+`7b2f5094e70f6c30d10f3c7c582e773c149e2ecb10ac321d02e7aaebe15898b5`
 
 As atualizações são lacradas: o Bento recusa qualquer versão que tenha sido mexida. Baixe só daqui.
 
