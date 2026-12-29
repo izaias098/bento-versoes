@@ -6,7 +6,7 @@ Um robozinho que ajuda por voz enquanto você joga, em português, grátis e rod
 
 ## Baixar
 
-1. **[Baixe o Instalar-Bento.zip](https://github.com/izaias098/bento-versoes/raw/main/Instalar-Bento.zip)** (90 MB, versão 5.13.2).
+1. **[Baixe o Instalar-Bento.zip](https://github.com/izaias098/bento-versoes/raw/main/Instalar-Bento.zip)** (90 MB, versão 5.14.0).
 2. Extraia o ZIP em um disco com espaço, de preferência que não seja o do Windows.
 3. Abra o **Bento.exe** e clique em **Instalar**. Ele baixa uns 7 GB, uma vez só.
 
@@ -26,7 +26,7 @@ O Windows pode mostrar um aviso azul, porque o programa não tem assinatura paga
 ## Conferir o arquivo
 
 SHA-256 do Instalar-Bento.zip:
-`7b2f5094e70f6c30d10f3c7c582e773c149e2ecb10ac321d02e7aaebe15898b5`
+`187298ee08b2d1b071e062d59e9571829ec3cf8f3c0202b665caafa925903dbf`
 
 As atualizações são lacradas: o Bento recusa qualquer versão que tenha sido mexida. Baixe só daqui.
 
