@@ -6,7 +6,7 @@ Um robozinho que ajuda por voz enquanto você joga, em português, grátis e rod
 
 ## Baixar
 
-1. Baixe o **Instalar-Bento** na [página de downloads](https://github.com/izaias098/bento-versoes/releases/latest).
+1. **[Baixe o Instalar-Bento.zip](https://github.com/izaias098/bento-versoes/raw/main/Instalar-Bento.zip)** (90 MB, versão 5.13.1).
 2. Extraia o ZIP em um disco com espaço, de preferência que não seja o do Windows.
 3. Abra o **Bento.exe** e clique em **Instalar**. Ele baixa uns 7 GB, uma vez só.
 
@@ -25,11 +25,11 @@ O Windows pode mostrar um aviso azul, porque o programa não tem assinatura paga
 
 ## Conferir o arquivo
 
-SHA-256 do Instalar-Bento-5.13.1.zip:
+SHA-256 do Instalar-Bento.zip:
 `df3c2aabe333b40cc91817ce25722c0edbf9c7f03ab9e32fe44d12af5903b4e8`
 
 As atualizações são lacradas: o Bento recusa qualquer versão que tenha sido mexida. Baixe só daqui.
 
 ## Créditos
 
-Os textos da wiki de Terraria e outras partes de terceiros seguem as licenças que vão dentro do pacote, em `app/biblioteca/LICENCA.txt`. Essa parte é CC BY-NC-SA: não pode ser vendida.
+Os textos da wiki de Terraria e outras partes de terceiros seguem as licenças que vão dentro do pacote, em `app/manuais/LICENCA.txt` e `app/biblioteca/LICENCA.txt`. A parte de Terraria é CC BY-NC-SA: não pode ser vendida.
